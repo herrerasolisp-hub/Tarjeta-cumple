@@ -1,0 +1,158 @@
+
+
+.caveat {
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400; /* Usa 400 o el peso que hayas elegido */
+    font-style: normal;
+}
+
+body { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    background: #9ed3ec; 
+    margin: 0; 
+    font-family: 'Caveat', cursive;}
+
+.card { width: 300px; height: 400px; position: relative; transform-style: preserve-3d; transition: transform 0.6s; cursor: pointer; }
+.card.open { transform: rotateY(180deg); }
+
+.face { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; background: white; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.back { transform: rotateY(180deg); padding: 20px; text-align: center; }
+
+/* Contenedor de la foto y stickers */
+.image-container { position: relative; width: 200px; }
+.birthday-image { width: 100%; border-radius: 10px; }
+
+/* Posicionamiento de stickers */
+.hat-sticker { position: absolute; top: -50px; left: 15%; width: 80px; }
+.balloon-stickers { position: absolute; top: -30px; right: -50px; width: 100px; }
+/* Asegura que el contenedor de la imagen tenga un tamaño fijo y centrado */
+.image-container {
+    position: relative;
+    width: 250px; /* Ajusta este tamaño al ancho de tu tarjeta */
+    margin: 0 auto;
+}
+
+/* Tamaño de la foto principal */
+.birthday-image {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Tamaño y posición del gorro (sombrero.png) */
+.hat-sticker {
+    position: absolute;
+    top: -40px; /* Muévelo hacia arriba fuera de la foto */
+    left: 10%;
+    width: 80px; /* Tamaño del gorro */
+}
+
+/* Tamaño y posición de los globos (balloons.png) */
+.balloon-stickers {
+    position: absolute;
+    top: 90px;
+    right: 60%;
+    width: 100px; /* Tamaño del grupo de globos */
+}
+
+/* Tamaño y posición del regalo o segundo sticker (ballons2.png) */
+.balloon-sticker {
+    position: absolute;
+    bottom: 20px;
+    right: 10px;
+    width: 100px; /* Tamaño del regalo */
+}
+/* Contenedor principal de la foto (el marco blanco) */
+.photo-frame {
+    position: relative;
+    width: 280px;      /* Ajusta este número para cambiar el tamaño de la tarjeta */
+    margin: 20px auto;
+    padding: 15px;
+    background: rgba(11, 164, 210, 0.87);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* La imagen de la persona */
+.birthday-image {
+    width: 100%;       /* Ocupa el 100% del marco */
+    border-radius: 10px;
+    display: block;
+}
+
+/* Sombrero: Ajusta 'top' y 'left' para moverlo */
+.hat-sticker {
+    position: absolute;
+    top: 69px;        /* Negativo sube el sombrero, positivo lo baja */
+    left: 35%;         /* Porcentaje de izquierda a derecha */
+    width: 79px;       /* Tamaño del sticker */
+    z-index: 2;        /* Asegura que quede encima */
+}
+
+/* Globos: Ajusta 'top' y 'right' para moverlo */
+.balloon-cluster {
+    position: absolute;
+    bottom: 20px;      /* Posición desde abajo */
+    right: 15px;       /* Posición desde la derecha */
+    width: 100px;      /* Tamaño del sticker */
+    z-index: 2;
+}
+.card-text {
+    text-align: left;
+    font-size: 30px;
+    margin-top: 10px; /* Cambia este valor para acercar o alejar el texto de la foto */
+    font-family: 'Caveat', cursive; /* Asegúrate de que use tu fuente */
+}
+/* Estilo para la cara de atrás */
+.face.back {
+    transform: rotateY(180deg); /* Esto hace que el texto no se vea en espejo */
+    background: rgba(11, 164, 210, 0.87) !important; /* Puedes ponerle un color de fondo diferente al frente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilo para el título interno */
+.inner-title {
+    font-family: 'Caveat', cursive;
+    color: #02141b; /* Un color rosa/fucsia para resaltar */
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* Estilo para el mensaje */
+.inner-message {
+    font-family: 'Caveat', cursive;
+    font-size: 22px;
+    color: #444;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.emoji-container {
+    font-size: 40px;
+    margin-top: 20px;
+}
+.panel-central { /* O el nombre de clase que usaste */
+    background-color: #18c6ed !important; /* Un color crema suave */
+    
+    /* Mantén el resto de tus propiedades, como estas: */
+    border-radius: 15px; 
+    padding: 10px;
+    width: 85%;
+    max-width: 300px;
+    margin: 0px auto;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card {
+    /* ... tus otras propiedades ... */
+    transition: transform 0.8s ease-in-out; /* Esto hace que el giro se vea suave */
+    transform-style: preserve-3d;
+}
